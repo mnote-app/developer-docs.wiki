@@ -21,7 +21,7 @@ They can be run with `npm run tomlrun <script> [-- args...]` or by using the CLI
 
 ## Running the web demo
 
-Mnote has a web demo and the Tauri desktop app. More information can be found in the [file structure article](./File Structure.md). 
+Mnote has a web demo and the Tauri desktop app. More information can be found in the file structure article. 
 
 To run the web demo, run `tomlrun app dev-web`.
 
